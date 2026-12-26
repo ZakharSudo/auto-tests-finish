@@ -44,7 +44,7 @@
 
 ### Клонирование репозитория
 ```bash
-git clone https://github.com
+git https://github.com/ZakharSudo/auto-tests-finish.git
 cd auto-tests-finish
 ```
 
